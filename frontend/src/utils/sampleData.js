@@ -1,0 +1,130 @@
+// TEMPORARY DATA. Will be replaced by real API data in Phase 7.
+
+export const sampleJobs = [
+  {
+    id: '1',
+    title: 'Frontend Developer (React)',
+    company: 'TechNova Solutions',
+    location: 'Indore, Madhya Pradesh',
+    experience: '1-3 years',
+    salary: '₹4 - 8 LPA',
+    type: 'Full Time',
+    mode: 'Hybrid',
+    skills: ['React', 'JavaScript', 'Tailwind CSS'],
+    posted: '2 days ago',
+    featured: true,
+  },
+  {
+    id: '2',
+    title: 'Data Analyst',
+    company: 'Insight Analytics',
+    location: 'Bengaluru, Karnataka',
+    experience: '2-4 years',
+    salary: '₹6 - 10 LPA',
+    type: 'Full Time',
+    mode: 'On-site',
+    skills: ['SQL', 'Excel', 'Power BI'],
+    posted: '1 day ago',
+    featured: true,
+  },
+  {
+    id: '3',
+    title: 'Digital Marketing Executive',
+    company: 'BrightEdge Media',
+    location: 'Remote',
+    experience: '0-2 years',
+    salary: '₹2.5 - 4 LPA',
+    type: 'Full Time',
+    mode: 'Remote',
+    skills: ['SEO', 'Google Ads', 'Content'],
+    posted: '3 days ago',
+    featured: true,
+  },
+  {
+    id: '4',
+    title: 'Software Engineering Intern',
+    company: 'CodeCraft Labs',
+    location: 'Pune, Maharashtra',
+    experience: 'Fresher',
+    salary: '₹15,000 - 25,000 / month',
+    type: 'Internship',
+    mode: 'On-site',
+    skills: ['Java', 'Git', 'Problem Solving'],
+    posted: 'Today',
+    featured: false,
+  },
+  {
+    id: '5',
+    title: 'Customer Support Associate',
+    company: 'ServeWell Services',
+    location: 'Remote',
+    experience: '0-1 years',
+    salary: '₹2 - 3.5 LPA',
+    type: 'Full Time',
+    mode: 'Remote',
+    skills: ['Communication', 'English', 'CRM'],
+    posted: '4 days ago',
+    featured: false,
+  },
+  {
+    id: '6',
+    title: 'Backend Developer (Node.js)',
+    company: 'CloudNest Systems',
+    location: 'Hyderabad, Telangana',
+    experience: '3-5 years',
+    salary: '₹10 - 18 LPA',
+    type: 'Full Time',
+    mode: 'Hybrid',
+    skills: ['Node.js', 'MongoDB', 'REST APIs'],
+    posted: '5 days ago',
+    featured: false,
+  },
+]
+
+export const jobCategories = [
+  { name: 'IT & Software', icon: 'Code' },
+  { name: 'Marketing', icon: 'Megaphone' },
+  { name: 'Design', icon: 'Palette' },
+  { name: 'Finance & Banking', icon: 'Landmark' },
+  { name: 'Healthcare', icon: 'HeartPulse' },
+  { name: 'Education', icon: 'GraduationCap' },
+  { name: 'Customer Support', icon: 'Headset' },
+  { name: 'Human Resources', icon: 'Users' },
+]
+
+export const sampleCompanies = [
+  { id: 'c1', name: 'TechNova Solutions', industry: 'IT Services', location: 'Indore' },
+  { id: 'c2', name: 'Insight Analytics', industry: 'Data & Analytics', location: 'Bengaluru' },
+  { id: 'c3', name: 'BrightEdge Media', industry: 'Marketing', location: 'Mumbai' },
+  { id: 'c4', name: 'CodeCraft Labs', industry: 'Software Product', location: 'Pune' },
+  { id: 'c5', name: 'CloudNest Systems', industry: 'Cloud Computing', location: 'Hyderabad' },
+  { id: 'c6', name: 'ServeWell Services', industry: 'Customer Support', location: 'Noida' },
+]
+
+export const careerResources = [
+  {
+    id: 'r1',
+    category: 'Resume Tips',
+    title: 'How to write a resume that gets shortlisted',
+    readTime: '5 min read',
+  },
+  {
+    id: 'r2',
+    category: 'Interview Prep',
+    title: 'Common interview questions and how to answer them',
+    readTime: '7 min read',
+  },
+  {
+    id: 'r3',
+    category: 'Fresher Guide',
+    title: 'Finding your first job without experience',
+    readTime: '6 min read',
+  },
+]
+
+export const siteStats = [
+  { value: '50,000+', label: 'Active Jobs' },
+  { value: '10,000+', label: 'Companies Hiring' },
+  { value: '2 Million+', label: 'Registered Job Seekers' },
+  { value: '1 Million+', label: 'Successful Applications' },
+]
